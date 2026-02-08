@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUPMTI – Refonte</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/hover.css/2.3.1/css/hover-min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <img src="image/Logo-SupMTI-s-descrip.png" alt="SUPMTI" height="40">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#stats">Statistiques</a></li>
+        <li class="nav-item"><a class="nav-link" href="#formations">Formations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedbacks">Avis</a></li>
+        <li class="nav-item"><a class="nav-link" href="#coop">Coopérations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#footer">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="hero">
+  <div id="heroCarousel" class="carousel slide carousel-fade"
+       data-bs-ride="carousel"
+       data-bs-interval="4000"
+       data-bs-pause="false">
+
+    <div class="carousel-inner">
+      <div class="carousel-item active hero-slide" style="background-image:url('image/hero1.jpg')">
+        <div class="hero-content text-center text-white">
+          <h1>Bienvenue à SUPMTI</h1>
+          <p>École Supérieure de Management et Technologies</p>
+        </div>
+      </div>
+
+      <div class="carousel-item hero-slide" style="background-image:url('image/hero2.jpg')">
+        <div class="hero-content text-center text-white">
+          <h1>Nos Filières</h1>
+          <p>Informatique, Management, Finance</p>
+        </div>
+      </div>
+
+      <div class="carousel-item hero-slide" style="background-image:url('image/hero3.jpg')">
+        <div class="hero-content text-center text-white">
+          <h1>Former les leaders de demain</h1>
+          <p>Un enseignement moderne et professionnel</p>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+<section id="stats" class="container my-5 text-center">
+  <div class="row">
+    <div class="col-md-4 wow animate__fadeInUp">
+      <div class="card p-4">
+        <h2>10+</h2>
+        <p>Filières</p>
+      </div>
+    </div>
+    <div class="col-md-4 wow animate__fadeInUp">
+      <div class="card p-4">
+        <h2>5000+</h2>
+        <p>Étudiants & Lauréats</p>
+      </div>
+    </div>
+    <div class="col-md-4 wow animate__fadeInUp">
+      <div class="card p-4">
+        <h2>15+</h2>
+        <p>Nationalités</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="formations" class="container my-5">
+  <h2>Nos Formations</h2>
+  <div class="row">
+    <div class="col-md-4 hvr-grow">
+      <div class="card text-center p-4">
+        <h5>Informatique</h5>
+        <p>Développement & Systèmes</p>
+      </div>
+    </div>
+    <div class="col-md-4 hvr-grow">
+      <div class="card text-center p-4">
+        <h5>Management</h5>
+        <p>Gestion & Entrepreneuriat</p>
+      </div>
+    </div>
+    <div class="col-md-4 hvr-grow">
+      <div class="card text-center p-4">
+        <h5>Finance</h5>
+        <p>Comptabilité & Audit</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="feedbacks" class="bg-light py-5">
+  <div class="container text-center">
+    <div class="row mt-4">
+      <h2>Avis des étudiants</h2>
+      <div class="col-md-4 d-flex">
+        <div class="card p-3">
+          <p>« J’ai choisi la filière Informatique pour la qualité de l’enseignement. »</p>
+          <strong>Yassine El Amrani – Informatique</strong>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="card p-3">
+          <p>« Une formation sérieuse en management et entrepreneuriat. »</p>
+          <strong>Salma Berrada – Management</strong>
+        </div>
+      </div>
+      <div class="col-md-4 d-flex">
+        <div class="card p-3">
+          <p>« Une base solide pour intégrer le monde professionnel. »</p>
+          <strong>Omar Benali – Finance</strong>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="coop" class="container my-5 text-center">
+  <h2>Nos Partenaires</h2>
+  <div class="row mt-4">
+    <div class="col-md-4"><div class="card p-4">Universités partenaires</div></div>
+    <div class="col-md-4"><div class="card p-4">Entreprises nationales</div></div>
+    <div class="col-md-4"><div class="card p-4">Partenaires internationaux</div></div>
+  </div>
+</section>
+
+<footer id="footer">
+  <p>📞 +212 5XX XX XX XX</p>
+  <p>✉️ contact@supmti.ma</p>
+  <p>📍 Meknès, Maroc</p>
+  <p>© 2026 SUPMTI</p>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
